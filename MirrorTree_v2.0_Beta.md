@@ -47,8 +47,7 @@ The **instructions** for the proper installation of mirrorTree 2.0 are the follo
  - Remember! Make sure your ClustalW path is modified in [modules.py](https://github.com/claudefa/PythonProject/blob/master/MirrorTree_v2_Beta/MirrorTree/modules.py).
  - Root privileges are needed for installation.
  - The following commands should be called in the command line inside the directory /install/:
-    * `python3 setup.py build`
-    * `sudo python3 setup.py install`
+`sudo python3 setup.py install`
 
 ##Organization of the code
 mirrorTree 2.0 package contains:
@@ -78,6 +77,7 @@ If starting from the two alignments (clustalW alignment with extension .aln):
 `mirrorTree_beta -i input1.aln input2.aln`
 
 If starting from the graphical interface:
+
 `mirrorTree_beta -vi`
 
 There are other parameter:
@@ -88,5 +88,7 @@ There are other parameter:
 - -id: identity. Change threshold of Blast filtering. By default it is set in 30.
 
 If any doubt:
-- `mirrorTree_beta -h`
+
+`mirrorTree_beta -h`
+
 This will show you how to execute the script.
