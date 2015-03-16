@@ -69,7 +69,8 @@ This script is executed in the command line as following:
 If starting from the two protein sequences (fasta format with extension .fa/.fasta):
 `mirrorTree -i input.fa`
 
-If starting form the two alignments (clustalW alignment with extension .aln):\n
+If starting form the two alignments (clustalW alignment with extension .aln):
+
 `mirrorTree -i input1.aln input2.aln`
 
 There are other parameter:
@@ -79,6 +80,8 @@ There are other parameter:
 - -e: evalue. Change threshold of Blast filtering. By default it is set in 0.00001.
 - -id: identity. Change threshold of Blast filtering. By default it is set in 30. 
 
-If any doubt:\n
-`mirrorTree -h` \n
+If any doubt:
+
+`mirrorTree -h`
+
 This will show you how to execute the script.
