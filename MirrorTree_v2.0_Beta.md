@@ -47,6 +47,7 @@ The **instructions** for the proper installation of mirrorTree 2.0 are the follo
  - Remember! Make sure your ClustalW path is modified in [modules.py](https://github.com/claudefa/PythonProject/blob/master/MirrorTree_v2_Beta/MirrorTree/modules.py).
  - Root privileges are needed for installation.
  - The following commands should be called in the command line inside the directory /install/:
+
 `sudo python3 setup.py install`
 
 ##Organization of the code
